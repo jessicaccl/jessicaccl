@@ -3,11 +3,11 @@
 # Olá, eu sou a Jessica Lima 👋
 
 <a href="https://jessica-lima.vercel.app">
-  <img src="https://readme-typing-svg.demolab.com?font=DM+Serif+Display&size=26&duration=2800&pause=900&color=A8472A&center=true&vCenter=true&width=620&lines=Product+Owner;Desenvolvedora+de+Software+com+IA;Qualidade+de+Software" alt="Product Owner · Desenvolvedora de Software com IA · Qualidade de Software" />
+  <img src="https://readme-typing-svg.demolab.com?font=DM+Serif+Display&size=26&duration=2800&pause=900&color=A8472A&center=true&vCenter=true&width=620&lines=PO+t%C3%A9cnica+%C2%B7+AI+Builder;Entendo+o+neg%C3%B3cio;Desenvolvo+com+IA;Garanto+a+qualidade" alt="PO técnica · AI Builder" />
 </a>
 
 **Product Owner que une negócio, tecnologia e qualidade.**<br />
-PO técnica: escrevo os critérios, testo, homologo com quem usa e monitoro depois da entrega.
+Entendo o negócio, desenvolvo com IA e garanto a qualidade, do critério de aceite ao monitoramento depois da entrega.
 
 <a href="https://jessica-lima.vercel.app"><img src="https://img.shields.io/badge/Portfólio-jessica--lima.vercel.app-1c2541?style=for-the-badge" alt="Portfólio" /></a>
 <a href="https://www.linkedin.com/in/jessica-lima-8ba677275/"><img src="https://img.shields.io/badge/LinkedIn-Jessica_Lima-a8472a?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>

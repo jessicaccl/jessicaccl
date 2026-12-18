@@ -43,6 +43,7 @@ Para mim, tecnologia só vale quando resolve o problema de quem usa. Por isso co
 |---|---|---|
 | **CRM Pro** | Funil em Kanban, painel de resultados e ficha do cliente. Recebe leads reais por webhook. | [Demo](https://crm-pro-jessica.vercel.app) · [Código](https://github.com/jessicaccl/crm-frontend) |
 | **Assina+** | Gestão de assinaturas com cobranças recorrentes e painel de provisões. 89 testes automatizados. | [Front](https://github.com/jessicaccl/gerenciamento-de-assinaturas-frontend) · [API](https://github.com/jessicaccl/gerenciamento-de-assinaturas-backend) |
+| **Clínica Online** | Psicologia online: anamnese só de marcar e matching que indica até 3 psicólogos compatíveis. Mais de 700 testes automatizados. | [Demo](https://clinicaonlineportfolio.netlify.app) |
 | **Loja Irmãs Amare** | Loja online do meu negócio, no ar. | [Loja](https://amare-omega.vercel.app) |
 | **Portfólio** | Construído como produto: PRD, user stories, critérios de aceite e qualidade no CI. | [Site](https://jessica-lima.vercel.app) · [Código](https://github.com/jessicaccl/portfolio) |
 
